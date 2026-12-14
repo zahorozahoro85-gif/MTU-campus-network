@@ -1,0 +1,29 @@
+SERVER1 DHCP PRE-CHANGE BACKUP
+Change ID: CHG-2026-002
+Server IP: 10.10.30.2
+
+POOL 1: ADMIN
+Default Gateway: 10.10.10.1
+DNS Server: 10.10.30.2
+Start IP: 10.10.10.10
+Subnet Mask: 255.255.255.192
+Maximum Users: 50
+
+POOL 2: WIFI
+Default Gateway: 10.10.40.1
+DNS Server: 10.10.30.2
+Start IP: 10.10.40.1
+Subnet Mask: 255.255.252.0
+Maximum Users: 1000
+
+POOL 3: STUDENT
+Default Gateway: 10.10.20.1
+DNS Server: 10.10.30.2
+Start IP: 10.10.20.10
+Subnet Mask: 255.255.254.0
+Maximum Users: 500
+
+NOTE:
+Pre-change values recorded from Packet Tracer.
+No DHCP settings modified.
+
