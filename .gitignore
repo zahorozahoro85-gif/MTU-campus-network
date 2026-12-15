@@ -1,0 +1,11 @@
+# Raw device configurations - contain real credentials
+raw/
+**/raw/
+clean_backup/
+*.secret
+*.key
+
+# Temporary and backup files
+*.save
+*.bak
+*~
